@@ -1,0 +1,3 @@
+Weather Parameter,MAE,RMSE,Bias
+Temperature,1.6,1.7888543819998317,1.2
+Pressure,1.8,1.8439088914585775,0.6

@@ -1,0 +1,6 @@
+actual_temperature,forecast_temperature,actual_pressure,forecast_pressure,temperature_error,pressure_error,absolute_temperature_error,absolute_pressure_error,bust_status
+28,29,1012,1010,-1,2,1,2,Normal Forecast
+30,32,1010,1012,-2,-2,2,2,Normal Forecast
+29,30,1008,1010,-1,-2,1,2,Normal Forecast
+32,35,1011,1013,-3,-2,3,2,Normal Forecast
+31,30,1009,1008,1,1,1,1,Possible Forecast Bust
